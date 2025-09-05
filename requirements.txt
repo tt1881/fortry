@@ -1,0 +1,15 @@
+# 核心框架
+streamlit==1.32.2  # Streamlit 主框架
+
+# 数据处理
+pandas==2.2.1       # 数据处理与分析
+numpy==1.26.4       # 数值计算
+
+# 可视化
+matplotlib==3.8.3   # 图表绘制
+openpyxl==3.1.2     # Excel 文件处理（pandas 依赖）
+
+# 其他依赖（代码中直接或间接使用）
+python-dateutil==2.9.0.post0  # 日期时间处理（pandas 依赖）
+pytz==2024.1                  # 时区处理（pandas 依赖）
+six==1.16.0                   # 兼容性工具（多个库依赖）
